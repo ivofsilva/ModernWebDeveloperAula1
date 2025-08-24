@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculadora IMC</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="data">
+                <div class="form">
+                    <form>
+                        <div class="row">
+                            <label>Altura:</label>
+                            <input type="text" id="altura" placeholder="Digite sua altura (em metros)" />
+                        </div>
+                        <div class="row">
+                            <label>Peso:</label>
+                            <input type="text" id="peso" placeholder="Digite seu peso (em kg)" />
+                        </div>
+                        <div class="row">
+                            <button type="submit" id="calcular">Calcular IMC</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="data">
+                <p>Seu IMC &eacute; <span id="imc"></span></p>
+            </div>
+            <div class="data">
+                <div>
+                    <h3>Classifica&ccedil;&atilde;o do IMC</h3>
+                    <ul>
+                        <li class="ListIMC" id="abaixo">Abaixo de 18,5</li>
+                        <li class="ListIMC" id="normal">Peso normal: 18,5 - 24,9</li>
+                        <li class="ListIMC" id="sobrepeso">Sobrepeso: 25 - 29,9</li>
+                        <li class="ListIMC" id="obesidade">Obesidade: Acima de 29,9</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </body>
+    <script lang="text/javascript" src="index.js"></script>
+</html>
